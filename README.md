@@ -55,8 +55,8 @@ You can start in the **Executive Bank Overview** to compare all three books side
 ## Running Locally
 
 ```bash
-git clone https://github.com/Sheetal305patel/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Sheetal305patel/CreditPulse-India-Loan-Early-Warning.git
+cd CreditPulse-India-Loan-Early-Warning
 pip install -r requirements.txt
 streamlit run app.py
 ```
