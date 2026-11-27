@@ -1,0 +1,80 @@
+{
+  "personal": {
+    "segment": "personal",
+    "label": "Personal Loans",
+    "champion_model": "LogisticRegression",
+    "train_rows": 15611,
+    "test_rows": 4942,
+    "train_stress_rate_pct": 3.67,
+    "test_stress_rate_pct": 3.44,
+    "logistic_regression": {
+      "pr_auc": 0.2942,
+      "roc_auc": 0.7379,
+      "recall_at_top15_pct": 54.12,
+      "precision_at_top15_pct": 12.4,
+      "false_alert_rate_at_top15_pct": 13.62
+    },
+    "hist_gradient_boosting": {
+      "pr_auc": 0.2706,
+      "roc_auc": 0.7487,
+      "recall_at_top15_pct": 55.29,
+      "precision_at_top15_pct": 12.67,
+      "false_alert_rate_at_top15_pct": 13.58
+    },
+    "latest_active_accounts": 1168,
+    "latest_high_risk_count": 59,
+    "latest_watch_risk_count": 12
+  },
+  "vehicle": {
+    "segment": "vehicle",
+    "label": "Vehicle Loans",
+    "champion_model": "HistGradientBoosting",
+    "train_rows": 16484,
+    "test_rows": 5405,
+    "train_stress_rate_pct": 3.18,
+    "test_stress_rate_pct": 3.16,
+    "logistic_regression": {
+      "pr_auc": 0.2256,
+      "roc_auc": 0.7574,
+      "recall_at_top15_pct": 54.39,
+      "precision_at_top15_pct": 11.47,
+      "false_alert_rate_at_top15_pct": 13.72
+    },
+    "hist_gradient_boosting": {
+      "pr_auc": 0.2663,
+      "roc_auc": 0.7599,
+      "recall_at_top15_pct": 54.97,
+      "precision_at_top15_pct": 11.59,
+      "false_alert_rate_at_top15_pct": 13.7
+    },
+    "latest_active_accounts": 1308,
+    "latest_high_risk_count": 42,
+    "latest_watch_risk_count": 14
+  },
+  "home": {
+    "segment": "home",
+    "label": "Home Loans",
+    "champion_model": "HistGradientBoosting",
+    "train_rows": 17210,
+    "test_rows": 5776,
+    "train_stress_rate_pct": 1.75,
+    "test_stress_rate_pct": 1.61,
+    "logistic_regression": {
+      "pr_auc": 0.2417,
+      "roc_auc": 0.7433,
+      "recall_at_top15_pct": 52.69,
+      "precision_at_top15_pct": 5.65,
+      "false_alert_rate_at_top15_pct": 14.39
+    },
+    "hist_gradient_boosting": {
+      "pr_auc": 0.2492,
+      "roc_auc": 0.7413,
+      "recall_at_top15_pct": 56.99,
+      "precision_at_top15_pct": 6.11,
+      "false_alert_rate_at_top15_pct": 14.32
+    },
+    "latest_active_accounts": 1446,
+    "latest_high_risk_count": 8,
+    "latest_watch_risk_count": 12
+  }
+}

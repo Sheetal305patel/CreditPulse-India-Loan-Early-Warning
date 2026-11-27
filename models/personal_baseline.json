@@ -1,0 +1,23 @@
+{
+  "sanctioned_amount_inr": 325000.0,
+  "interest_rate": 14.57,
+  "tenure_months": 36.0,
+  "loan_age_months": 9.0,
+  "emi_inr": 11358.0,
+  "outstanding_balance_inr": 242620.0,
+  "balance_to_sanctioned_ratio": 0.8061,
+  "monthly_income_inr": 61258.0,
+  "foir": 0.3629,
+  "cibil_score": 726.0,
+  "dpd": 0.0,
+  "max_dpd_3m": 0.0,
+  "max_dpd_6m": 0.0,
+  "dpd_trend_3m": 0.0,
+  "bounced_emis_3m": 0.0,
+  "bounced_emis_6m": 0.0,
+  "employer_stability_yrs": 2.6,
+  "unsecured_enquiries_6m": 1.0,
+  "state": "Maharashtra",
+  "branch_tier": "Metro",
+  "employment_type": "Salaried Private"
+}
